@@ -1,0 +1,256 @@
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: antiquewhite;
+}
+body{
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+.logo img{
+  max-width: 100px;
+}
+.nav-links{
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+nav ul li a{
+  text-decoration: none;
+  color: #191818;
+  font-weight: bold;
+}
+nav ul li a:hover{
+  color: #ff0f5f;
+}
+
+.main_img-div{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  padding: 0 15px;
+}
+.main_img{
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.main_img:hover{
+  transform: scale(1.03);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+
+.button-div{
+  text-align: center;
+}
+.Order-button {
+  padding: 12px 30px;
+  background-color: #ff0f5f;
+  color: #fff;
+  border: none;
+  margin-top: 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.Order-button:hover {
+  background-color: #ff66a1;
+  transform: scale(1.1);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+#parle_family{
+  font-size: 34px;
+  font-weight: 700;
+  color: black;
+  text-align: center;
+  margin-top: 30px;
+}
+.gallery{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+.item{
+  text-align: center;
+}
+.item img{
+  width: 100%;
+  height: 300px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.item img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+.item h4{
+  margin-top: 12px;
+  font-size: 1rem;
+  color: #191818;
+}
+
+footer{
+   text-align: center;
+  color: #0b0b0b;
+  padding: 40px 15px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-contact,
+.footer-social,
+.footer-links{
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-contact h4,
+.footer-social h4,
+.footer-links h4{
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #161616; 
+}
+
+.footer-contact p{
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.footer-social .social-icons a{
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.footer-social .social-icons img{
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease;
+}
+
+.footer-social .social-icons img:hover{
+  transform: scale(1.2);
+}
+
+.footer-links ul{
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li{
+  margin: 8px 0;
+}
+
+.footer-links ul li a{
+  color: #0f0e0e; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover{
+  color: #191818;
+}
+.footer-bottom{
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid rgba(255,255,255,0.4);
+  padding-top: 15px;
+  font-size: 0.9rem;
+}
+
+.footer-bottom::after {
+  content: "Website Design & Content © Parle-G";
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8rem;
+  color: #2d2b2b;
+}
+
+
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-contact, .footer-social, .footer-links {
+    min-width: 100%;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px){
+  .gallery{
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .main_img{
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px){
+  header{
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav-links{
+    flex-direction: column;
+    gap: 15px;
+  }
+  .gallery{
+    grid-template-columns: 1fr;
+  }
+  .item img{
+    height: auto;
+  }
+}
+@media (max-width: 480px){
+  #parle_family{
+    font-size: 28px;
+  }
+  .Order-button{
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+  .footer-container{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-contact, .footer-social, .footer-links{
+    min-width: 100%;
+  }
+}
